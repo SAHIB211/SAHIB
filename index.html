@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Shooter Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="hud">
+            <div class="score">Score: <span id="scoreValue">0</span></div>
+            <div class="health">Health: <span id="healthValue">100</span></div>
+            <div class="level">Level: <span id="levelValue">1</span></div>
+        </div>
+        <div id="gameOver" class="hidden">
+            <div class="gameOverContent">
+                <h1>GAME OVER</h1>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <p>Level Reached: <span id="finalLevel">1</span></p>
+                <button onclick="location.reload()">Play Again</button>
+            </div>
+        </div>
+        <div id="levelUp" class="hidden">
+            <div class="levelUpContent">
+                <h2>LEVEL UP!</h2>
+                <p id="levelUpText">Level 2</p>
+                <p>Get ready...</p>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
